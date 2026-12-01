@@ -89,7 +89,7 @@ Because of these limitations, the patient count should be interpreted as a disti
 
 In a real healthcare information system, a unique patient identifier would be necessary for reliable patient-level analysis.
 
-##Conclusion
+## Conclusion
 
 This project provided practical experience in transforming healthcare data into meaningful visual insights using Power BI.
 
